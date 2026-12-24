@@ -1,10 +1,10 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Course materials, schedules, and resources for classes taught.
+title: Coursework
+description: Course materials, schedules, and resources for classes I've completed so far.
 nav: true
-nav_order: 6
+nav_order: 2
 calendar: true
 ---
 

@@ -1,17 +1,45 @@
 ---
 layout: page
-title: project 1
-description: with background image
-img: assets/img/12.jpg
+title: Project 1
+description: Can and Bottle Manual Crushing Machine
+img: assets/img/full_machine.jpeg
 importance: 1
 category: work
-related_publications: true
+related_publications: false
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+<h2 style="color: var(--global-theme-color, #2563eb);">⚙️ At a glance</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.25rem;">
+    <span style="border: 1px solid var(--global-theme-color, #2563eb); color: var(--global-theme-color, #2563eb); border-radius: 999px; padding: 0.3rem 0.75rem;">MECH420 · Mechanical Design</span>
+    <span style="border: 1px solid var(--global-theme-color, #2563eb); color: var(--global-theme-color, #2563eb); border-radius: 999px; padding: 0.3rem 0.75rem;">5-person team</span>
+    <span style="border: 1px solid var(--global-theme-color, #2563eb); color: var(--global-theme-color, #2563eb); border-radius: 999px; padding: 0.3rem 0.75rem;">9:1 gear reduction</span>
+    <span style="border: 1px solid var(--global-theme-color, #2563eb); color: var(--global-theme-color, #2563eb); border-radius: 999px; padding: 0.3rem 0.75rem;">Hand-powered</span>
+</div>
 
+<h2 style="color: var(--global-theme-color, #2563eb);">🛠️ Project &amp; role</h2>
+<div style="border-left: 4px solid var(--global-theme-color, #2563eb); padding: 0.75rem 1rem; margin: 1rem 0; background: var(--global-code-bg-color, rgba(37, 99, 235, 0.06));">
+    <p>As team lead for a 5-person group in MECH420 (Mechanical Design), I produced the full CAD assembly and manufacturing plan, managed the build, and contributed hands-on to manufacturing alongside the team.</p>
+</div>
+
+<h2 style="color: var(--global-theme-color, #2563eb);">⚙️ Design &amp; mechanism</h2>
+<p>The design is a hand-cranked crank-slider mechanism that drives a crusher head down onto bottles or cardboard, built around a chassis-mounted shaft and a 9:1 ratio speed reducer gear train, with bearings supporting each shaft and set screws fixing the gears in place.</p>
+
+<h2 style="color: var(--global-theme-color, #2563eb);">🧩 Design decisions</h2>
+<p>Two decisions in particular shaped the final design, both driven by what was actually available to build with, not just what was ideal on paper:</p>
+<div style="border-left: 4px solid var(--global-theme-color, #2563eb); padding: 0.75rem 1rem; margin: 1rem 0; background: var(--global-code-bg-color, rgba(37, 99, 235, 0.06));">
+    <p><strong>Bearing adaptation</strong></p>
+    <p>The original bearing size called for a bore larger than any drill bit available in the workshop. Rather than hold up the build, we resized to a smaller bearing that we could actually machine the seat for. I'd like to point out that this serves as a reminder that a design isn't finished until it's manufacturable with the tools on hand.</p>
+</div>
+<div style="border-left: 4px solid var(--global-theme-color, #2563eb); padding: 0.75rem 1rem; margin: 1rem 0; background: var(--global-code-bg-color, rgba(37, 99, 235, 0.06));">
+    <p><strong>Crusher head redesign</strong></p>
+    <p>A circular wooden crusher head turned out to be impractical to produce with our manufacturing access, so we redesigned it as a square head — which in turn meant redesigning the crusher guide to match. One constraint cascaded into a second design change, and we had to re-verify the kinematics still worked with the new geometry.</p>
+</div>
+
+<div style="border-left: 4px solid #16a34a; padding: 0.75rem 1rem; margin: 1.25rem 0; background: rgba(22, 163, 74, 0.08);">
+    <p><strong>Result:</strong> The finished machine reliably crushes both bottles and cardboard. A demo video is embedded below.</p>
+</div>
+
+<!--
 To give your project a background in the portfolio page, just add the img tag to the front matter like so:
 
     ---
@@ -20,62 +48,63 @@ To give your project a background in the portfolio page, just add the img tag to
     description: a project with a background image
     img: /assets/img/12.jpg
     ---
+-->
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/side_view.jpeg" title="Side view of the can and bottle crushing machine" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/full_machine.jpeg" title="Full view of the can and bottle crushing machine" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/inside.jpeg" title="Inside the can and bottle crushing machine" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
+    Left to right: Side View of the Machine, Front View of the Machine, Close-Up Inside View of the Machine
 </div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+<div style="width: 100%; max-width: 600px; margin: 0 auto;">
+    <video controls muted preload="metadata" playsinline poster="{{ '/assets/img/full_machine.jpeg' | relative_url }}" class="img-fluid rounded z-depth-1" style="display: block; width: 100%; height: auto; margin: 0 auto;">
+        <source src="{{ '/assets/video/overview.mp4' | relative_url }}" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+    <div class="caption" style="text-align: center;">
+        Overview of the Machine
     </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
 </div>
 
-You can also put regular text between your rows of images, even citations {% cite einstein1950meaning %}.
-Say you wanted to write a bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
+<h2 style="color: var(--global-theme-color, #2563eb);">🔄 How to operate</h2>
+<ol>
+    <li>A bottle/can or piece of cardboard is placed under the square crusher head and into the 3D printed stabilizer, which keeps it aligned under the crusher head.</li>
+    <li>Turn the hand crank. The crank is connected to a gear train that steps down the input speed and increases the torque delivered to the mechanism.</li>
+    <li>Crank-slider converts rotation to a crushing stroke.</li>
+    <li>The gear train drives a crank-slider linkage, which turns the hand crank's rotary motion into the up-down linear motion of the square crusher head.</li>
+    <li>The crusher head compresses the material against the base of the guide, crushing the bottle or flattening the cardboard.</li>
+    <li>No motor or power source is needed — the gear reduction means a moderate hand-crank force is enough to generate the force needed to crush rigid materials like bottles.</li>
+</ol>
+<div style="border-left: 4px solid #d97706; padding: 0.75rem 1rem; margin: 1rem 0; background: rgba(217, 119, 6, 0.08);">
+    <p><strong>Note:</strong> this build currently handles crushing only; sorting different material types is a planned extension, not yet implemented in this version.</p>
+</div>
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        <video controls preload="metadata" playsinline poster="{{ '/assets/img/full_machine.jpeg' | relative_url }}" class="img-fluid rounded z-depth-1" style="display: block; width: 100%; height: auto;">
+            <source src="{{ '/assets/video/bottle_crush.mp4' | relative_url }}" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+        <div class="caption" style="text-align: center;">
+            Demo video
+        </div>
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/crushed_bottle.jpeg" title="Crushed bottle after pressing" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
+
+<h2 style="color: var(--global-theme-color, #2563eb);">🚀 Future development</h2>
+<div style="border-left: 4px solid #d97706; padding: 0.75rem 1rem; margin: 1rem 0; background: rgba(217, 119, 6, 0.08);">
+    <p>We had originally intended to add a sorting mechanism which entailed moving the white stabilizer part to the corresponding side (left/right) to drop the crushed specimen into the appropriate bin. Due to time constraints and the pressure of juggling both final exams and this project, we had to leave sorting as a future upgrade because it was not the main focus of this project. We used the time we had to focus on the mechanical design of the shafts and gears, selection of bearings, tolerances and fits and actual manufacturing.</p>
 </div>
 
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
 
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
