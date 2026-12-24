@@ -106,5 +106,3 @@ To give your project a background in the portfolio page, just add the img tag to
 <div style="border-left: 4px solid #d97706; padding: 0.75rem 1rem; margin: 1rem 0; background: rgba(217, 119, 6, 0.08);">
     <p>We had originally intended to add a sorting mechanism which entailed moving the white stabilizer part to the corresponding side (left/right) to drop the crushed specimen into the appropriate bin. Due to time constraints and the pressure of juggling both final exams and this project, we had to leave sorting as a future upgrade because it was not the main focus of this project. We used the time we had to focus on the mechanical design of the shafts and gears, selection of bearings, tolerances and fits and actual manufacturing.</p>
 </div>
-
-
