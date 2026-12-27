@@ -1,0 +1,87 @@
+- year: "2026-2027"
+  courses:
+    - title: "MATH 251 - Numerical Computing"
+      term: Fall
+      description: "Computational methods for solving mathematical and engineering problems."
+    - title: "MECH 414 - Thermodynamics II"
+      term: Fall
+      description: "Advanced thermodynamics concepts and their engineering applications."
+    - title: "MECH 420 - Mechanical Design I"
+      term: Fall
+      description: "Fundamentals of mechanical design and engineering decision-making."
+    - title: "MECH 421 - Manufacturing Processes I"
+      term: Fall
+      description: "Overview of manufacturing processes and methods used to produce engineering components."
+    - title: "PHYS 211L - Electricity & Magnetism Lab"
+      term: Fall
+      description: "Laboratory work exploring electricity and magnetism."
+- year: "2025-2026"
+  courses:
+    - title: "EECE 312 - Electronics for Mechanical Engineering Students"
+      term: Fall
+      description: "Introduction to electronic systems and their applications in mechanical engineering."
+    - title: "EECE 312L - Circuits and Electronics Lab"
+      term: Fall
+      description: "Laboratory work with electrical circuits and electronic components."
+    - title: "MATH 212 - Introduction to Partial Differential Equations"
+      term: Fall
+      description: "Introduction to partial differential equations and methods for solving them."
+    - title: "MECH 310 - Thermodynamics I"
+      term: Fall
+      description: "Thermodynamic principles and their applications in engineering."
+    - title: "MECH 340 - Engineering Materials"
+      term: Fall
+      description: "Properties and behavior of materials used in engineering."
+    - title: "MATH 218 - Elementary Linear Algebra with Applications"
+      term: Spring
+      description: "Fundamentals of linear algebra and their applications."
+    - title: "MECH 314 - Introduction to Fluids Engineering"
+      term: Spring
+      description: "Introduction to fluid behavior and its applications in engineering."
+    - title: "MECH 320 - Mechanics of Materials"
+      term: Spring
+      description: "Analysis of how materials and structural elements respond to applied loads."
+    - title: "MECH 332 - Mechanics of Machines"
+      term: Spring
+      description: "Study of the motion and forces of machine components and mechanisms."
+    - title: "MECH 341 - Materials Lab"
+      term: Spring
+      description: "Laboratory study and testing of engineering materials."
+    - title: "MECH 430 - Process Instrumentation & Measurement"
+      term: Spring
+      description: "Principles and methods for instrumentation and measurement in engineering processes."
+    - title: "MECH 432 - Dynamic System Analysis"
+      term: Summer
+      description: "Analysis of dynamic systems and their behavior over time."
+- year: "2024-2025"
+  courses:
+    - title: "CIVE 210 - Statics"
+      term: Fall
+      description: "Study of forces and equilibrium in engineering structures."
+    - title: "EECE 230 - Introduction to Computation & Programming"
+      term: Fall
+      description: "Introduction to computation and programming concepts using Python."
+    - title: "MATH 201 - Calculus & Analytical Geometry III"
+      term: Fall
+      description: "Calculus and analytical geometry topics covered in the course."
+    - title: "EECE 210 - Electric Circuits"
+      term: Spring
+      description: "Study of electrical circuits and their components."
+    - title: "MATH 202 - Differential Equations"
+      term: Spring
+      description: "Methods for formulating and solving differential equations."
+    - title: "MECH 201 - Computer Aided Drawing & Design"
+      term: Spring
+      description: "Use of computer-aided tools for engineering drawing and design."
+    - title: "MECH 230 - Dynamics"
+      term: Spring
+      description: "Study of motion and the forces acting on moving bodies."
+    - title: "PHYS 211 - Electricity & Magnetism"
+      term: Spring
+      description: "Fundamental principles of electricity and magnetism."
+    - title: "CHEM 202 - Introduction to Environmental Chemistry"
+      term: Summer
+      description: "Introduction to the chemical processes and principles involved in environmental systems."
+    - title: "STAT 230 - Introduction to Probability & Random Variables"
+      term: Summer
+      description: "Introduction to probability theory and random variables."
