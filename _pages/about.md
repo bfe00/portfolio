@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a Senior Mechanical Engineering Undergraduate student (Third Year) at the American University of Beirut, with a passion for manufacturing and mechanism design. I like projects that go from CAD to a working physical prototype, modeled fully in SolidWorks and built to actually function, not just render nicely.
+I'm a Junior Mechanical Engineering Undergraduate student (Third Year) at the American University of Beirut, with a passion for manufacturing and mechanism design. I like projects that go from CAD to a working physical prototype, modeled fully in SolidWorks and built to actually function, not just render nicely.
 
 I'm especially interested in mechanical design, robotics and manufacturing.
 
